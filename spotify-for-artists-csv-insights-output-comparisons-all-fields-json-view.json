@@ -1,0 +1,508 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Neon Harbor",
+    "albumTitle": "Night Signals",
+    "trackId": null,
+    "isrc": "XXSMP2600001",
+    "metric": "streams",
+    "baseline": 18420,
+    "current": 21960,
+    "delta": 3540,
+    "percentChange": 19.2182,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "comparable",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "isrc",
+    "identityConfidence": "high",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 2
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 2
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Neon Harbor",
+    "albumTitle": "Night Signals",
+    "trackId": null,
+    "isrc": "XXSMP2600001",
+    "metric": "saves",
+    "baseline": 1204,
+    "current": 1390,
+    "delta": 186,
+    "percentChange": 15.4485,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "comparable",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "isrc",
+    "identityConfidence": "high",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 2
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 2
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Paper Satellites",
+    "albumTitle": "Night Signals",
+    "trackId": null,
+    "isrc": "XXSMP2600002",
+    "metric": "streams",
+    "baseline": 9875,
+    "current": 8820,
+    "delta": -1055,
+    "percentChange": -10.6835,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "comparable",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "isrc",
+    "identityConfidence": "high",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 3
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 3
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Paper Satellites",
+    "albumTitle": "Night Signals",
+    "trackId": null,
+    "isrc": "XXSMP2600002",
+    "metric": "saves",
+    "baseline": 640,
+    "current": 601,
+    "delta": -39,
+    "percentChange": -6.0937,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "comparable",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "isrc",
+    "identityConfidence": "high",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 3
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 3
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Static, Again",
+    "albumTitle": "Night Signals",
+    "trackId": null,
+    "isrc": "XXSMP2600003",
+    "metric": "streams",
+    "baseline": 4210,
+    "current": 6315,
+    "delta": 2105,
+    "percentChange": 50,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "comparable",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "isrc",
+    "identityConfidence": "high",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 4
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 4
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Static, Again",
+    "albumTitle": "Night Signals",
+    "trackId": null,
+    "isrc": "XXSMP2600003",
+    "metric": "saves",
+    "baseline": 215,
+    "current": 330,
+    "delta": 115,
+    "percentChange": 53.4884,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "comparable",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "isrc",
+    "identityConfidence": "high",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 4
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 4
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Slow Orbit",
+    "albumTitle": "Single",
+    "trackId": null,
+    "isrc": "XXSMP2600004",
+    "metric": "streams",
+    "baseline": 0,
+    "current": 2475,
+    "delta": 2475,
+    "percentChange": null,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "new_activity",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "isrc",
+    "identityConfidence": "high",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 5
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 5
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Slow Orbit",
+    "albumTitle": "Single",
+    "trackId": null,
+    "isrc": "XXSMP2600004",
+    "metric": "saves",
+    "baseline": 0,
+    "current": 190,
+    "delta": 190,
+    "percentChange": null,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "new_activity",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "isrc",
+    "identityConfidence": "high",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 5
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 5
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Window Light (Acoustic)",
+    "albumTitle": "Night Signals",
+    "trackId": null,
+    "isrc": null,
+    "metric": "streams",
+    "baseline": 1530,
+    "current": 1530,
+    "delta": 0,
+    "percentChange": 0,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "comparable",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "title",
+    "identityConfidence": "low",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 6
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 6
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Window Light (Acoustic)",
+    "albumTitle": "Night Signals",
+    "trackId": null,
+    "isrc": null,
+    "metric": "saves",
+    "baseline": 88,
+    "current": 91,
+    "delta": 3,
+    "percentChange": 3.4091,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "comparable",
+    "reason": null,
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "title",
+    "identityConfidence": "low",
+    "baselineSourceRows": [
+      {
+        "fileIndex": 0,
+        "row": 6
+      }
+    ],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 6
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Glass Coast",
+    "albumTitle": "Single",
+    "trackId": null,
+    "isrc": "XXSMP2600005",
+    "metric": "streams",
+    "baseline": null,
+    "current": 3890,
+    "delta": null,
+    "percentChange": null,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "not_comparable",
+    "reason": "missing_baseline",
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "none",
+    "identityConfidence": "low",
+    "baselineSourceRows": [],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 7
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordType": "trackComparison",
+    "artistKey": "sample-artist",
+    "artistName": "Sample Artist (synthetic)",
+    "trackTitle": "Glass Coast",
+    "albumTitle": "Single",
+    "trackId": null,
+    "isrc": "XXSMP2600005",
+    "metric": "saves",
+    "baseline": null,
+    "current": 402,
+    "delta": null,
+    "percentChange": null,
+    "baselineDailyRate": null,
+    "currentDailyRate": null,
+    "dailyRateDelta": null,
+    "dailyRatePercentChange": null,
+    "comparisonBasis": "raw",
+    "status": "not_comparable",
+    "reason": "missing_baseline",
+    "baselinePeriodStart": "2026-10-05",
+    "baselinePeriodEnd": "2026-11-01",
+    "baselineDays": 28,
+    "currentPeriodStart": "2026-11-02",
+    "currentPeriodEnd": "2026-11-29",
+    "currentDays": 28,
+    "equalPeriods": true,
+    "matchMethod": "none",
+    "identityConfidence": "low",
+    "baselineSourceRows": [],
+    "currentSourceRows": [
+      {
+        "fileIndex": 1,
+        "row": 7
+      }
+    ]
+  }
+]
